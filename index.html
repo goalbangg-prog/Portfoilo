@@ -422,14 +422,16 @@ main{margin-left:210px}
       <div class="insight">💡 매뉴얼에 적어 둔 문제도 실제 과제에서 다시 틀렸습니다.<br>규칙을 아는 것과 지키는 것은 달랐습니다.</div>
     </div>
     <div class="project-visual fade">
-      <div class="browser-frame"><div class="browser-bar"><i></i><i></i><i></i><span>Sphera 매뉴얼 · v3.0</span></div>
+      <div class="browser-frame"><div class="browser-bar"><i></i><i></i><i></i><span>Sphera LCA for Experts 사용 매뉴얼</span></div>
         <div class="screen">
-          <div class="shot active"><div class="panel"><h6>MANUAL · V3.0</h6><h3>실제 업무 순서를 따라가는 구성</h3><div class="sub">처음 쓰는 사람이 앞에서부터 따라 하면 ILCD 파일까지 나오도록 구성</div><div class="flow c6 tight"><div><div class="k">01</div><h4>설치·환경</h4><p>설치와 재설치, 업데이트, 고객지원 문의 방법</p></div><div><div class="k">02</div><h4>DB 연결</h4><p>ecoinvent 통합 DB 열기, KEITI 국가 LCI DB 가져오기</p></div><div><div class="k">03</div><h4>Process 만들기</h4><p>Flow 입력, 엑셀 ↔ Sphera 붙여넣기 규칙</p></div><div><div class="k">04</div><h4>Plan 연결</h4><p>원료 → 부품 → 조립 순서로 선 잇기</p></div><div><div class="k">05</div><h4>결과 확인</h4><p>EF 3.1 Climate Change - total 기준, 검산</p></div><div class="hl"><div class="k">06</div><h4>ILCD 내보내기</h4><p>Save as process, ecoinvent 버전 바꿔 쓰기</p></div></div></div></div>
-          <div class="shot"><div class="panel"><h6>TROUBLESHOOTING</h6><h3>막혔던 곳과 해결 방법</h3><div class="sub">직접 부딪혀 해결한 뒤 매뉴얼에 넣은 내용</div><table class="ptable"><tr><th>문제</th><th>해결</th></tr><tr><td>ILCD 내보내기가 모든 EF 버전에서 실패</td><td>재설치·업데이트 뒤 해결</td></tr><tr><td>KEITI 국가 LCI DB가 가져오기에서 오류</td><td>파일명의 버전 숫자를 지우면 들어감<small>ZIP만 넣으면 바꿔 주는 변환기 웹앱 제작</small></td></tr><tr><td>Plan은 ILCD로 바로 내보내지지 않음</td><td>Plan 창에서 Save as process로 저장한 뒤 내보냄</td></tr><tr><td>ecoinvent 버전만 바꿔 끼울 수 없음</td><td>Process 단위로 내보내 다른 버전 DB에 가져옴</td></tr></table></div></div>
+          <div class="shot active"><img src="img/manual-steps.jpg" alt="매뉴얼의 따라 하기 순서 표: 프로그램 실행부터 저장, 엑셀 자료 넣기까지" loading="lazy"></div>
+          <div class="shot"><img src="img/manual-connect.jpg" alt="매뉴얼의 No connection possible 오류 해결 쪽" loading="lazy"></div>
+          <div class="shot"><img src="img/manual-paste.jpg" alt="매뉴얼의 Excel에서 Sphera로 붙여넣기 규칙 쪽" loading="lazy"></div>
+          <div class="shot"><img src="img/manual-errors.jpg" alt="매뉴얼의 자주 나는 오류 표" loading="lazy"></div>
           <div class="shot"><div class="panel"><h6>ISSUE LOG</h6><h3>2주간 기록한 문제 193건</h3><div class="sub">업무 단계별 건수 · 입력과 모델 작성 단계에 가장 많이 몰림</div><div class="pbars"><div class="pbar"><div>준비 (학습·설치)</div><span><i style="width:78%"></i></span><b>38</b></div><div class="pbar"><div>앞단 자료 정리</div><span><i style="width:20%"></i></span><b>10</b></div><div class="pbar"><div>DB 선택</div><span><i style="width:53%"></i></span><b>26</b></div><div class="pbar hl"><div>입력·모델 작성</div><span><i style="width:100%"></i></span><b>49</b></div><div class="pbar"><div>결과 확인</div><span><i style="width:47%"></i></span><b>23</b></div><div class="pbar"><div>ILCD 작성</div><span><i style="width:43%"></i></span><b>21</b></div><div class="pbar"><div>자동화 시도</div><span><i style="width:53%"></i></span><b>26</b></div></div><div class="pnote">193건 중 23건은 오류 표시 없이 결과만 틀린 문제였습니다.</div></div></div>
         </div>
       </div>
-      <div class="tabs"><button class="tab active">매뉴얼 구성</button><button class="tab">막혔던 곳과 해결</button><button class="tab">문제 193건</button></div>
+      <div class="tabs"><button class="tab active">따라 하기 순서</button><button class="tab">연결 오류 해결</button><button class="tab">엑셀 붙여넣기 규칙</button><button class="tab">자주 나는 오류</button><button class="tab">문제 193건</button></div>
     </div>
   </div>
 </section>
@@ -495,10 +497,12 @@ main{margin-left:210px}
       <div class="browser-frame"><div class="browser-bar"><i></i><i></i><i></i><span>Sphera LCA for Experts · NEDEC</span></div>
         <div class="screen">
           <div class="shot active"><div class="panel"><h6>STRUCTURE</h6><h3>공정 6개 = ILCD 6개</h3><div class="sub">공정흐름도대로 나누고, 공정마다 그 공정의 배출량만 나오게 구성</div><div class="lanes"><div class="lane"><b>기존제품</b><div><div class="k">ILCD 01</div><h4>용해</h4><p>전력, 탈산제</p></div><em>→</em><div><div class="k">ILCD 02</div><h4>주조</h4><p>전력, 이형제, 윤활유 등</p></div><em>→</em><div><div class="k">ILCD 03</div><h4>후공정</h4><p>전력, 절삭유, 세척액 등</p></div></div><div class="lane hl"><b>개발제품</b><div><div class="k">ILCD 04</div><h4>용해</h4><p>전력, 탈산제</p></div><em>→</em><div><div class="k">ILCD 05</div><h4>주조</h4><p>전력, 이형제, 윤활유 등</p></div><em>→</em><div><div class="k">ILCD 06</div><h4>후공정</h4><p>전력, 절삭유, 세척액 등</p></div></div></div><div class="pnote">원재료 생산(제조전단계)은 범위에서 제외 · Sphera 결과와 엑셀 산정값이 6개 공정 모두 일치</div></div></div>
+          <div class="shot"><img src="img/nedec-list.jpg" alt="Sphera의 NEDEC 폴더에 만든 Plan 6개 목록" loading="lazy"></div>
+          <div class="shot"><img src="img/nedec-plan.jpg" alt="개발제품 후공정 Plan: 전력, 윤활유, 절삭유, 세척액, 폐기물 처리 Process를 후공정에 연결" loading="lazy"></div>
           <div class="shot"><div class="panel"><h6>DECISIONS</h6><h3>엑셀을 Sphera로 옮기며 정한 처리</h3><div class="sub">엑셀에서는 드러나지 않다가 Sphera에 넣을 때 생긴 문제</div><table class="ptable"><tr><th>문제</th><th>처리</th></tr><tr><td>전력·윤활유는 ILCD DB 없이 배출계수만 있음</td><td>배출계수만 넣은 Process를 만들어 연결</td></tr><tr><td>폐유·폐보루가 처리 공정과 이어지지 않음</td><td>공정 Inputs에 음수로 입력</td></tr><tr><td>스크랩 값이 공장 평균이라 물질수지가 맞지 않음</td><td>제품별 값으로 교체<small>배출량에는 영향 없음</small></td></tr><tr><td>윤활유 3종이 같은 Flow를 쓰면 연결이 섞임</td><td>Flow를 새로 만들어 구분</td></tr></table></div></div>
         </div>
       </div>
-      <div class="tabs"><button class="tab active">공정 구성</button><button class="tab">옮기며 정한 처리</button></div>
+      <div class="tabs"><button class="tab active">공정 구성</button><button class="tab">Plan 6개</button><button class="tab">후공정 Plan</button><button class="tab">옮기며 정한 처리</button></div>
     </div>
   </div>
 </section>
@@ -533,9 +537,10 @@ main{margin-left:210px}
           <div class="shot"><img src="img/sst-template.jpg" alt="표준 템플릿 Inputs 시트: 엑셀 재료명과 양 옆에 Sphera Inputs 열을 붙인 표" loading="lazy"></div>
           <div class="shot"><img src="img/sst-db.jpg" alt="Sphera Support Tool의 DB 연결 상태 화면과 외부 ILCD 변환 화면" loading="lazy"></div>
           <div class="shot"><img src="img/sst-match.jpg" alt="엑셀 물질명과 Sphera Flow 매칭 화면, Inputs 복사 화면, 공정 진행 화면" loading="lazy"></div>
+          <div class="shot"><img src="img/sst-desktop.jpg" alt="바탕화면의 Sphera Support Tool과 LCA for Experts 바로가기" loading="lazy"></div>
         </div>
       </div>
-      <div class="tabs"><button class="tab active">작업 흐름</button><button class="tab">표준 템플릿</button><button class="tab">DB · ILCD 변환</button><button class="tab">Flow 매칭 · 복사</button></div>
+      <div class="tabs"><button class="tab active">작업 흐름</button><button class="tab">표준 템플릿</button><button class="tab">DB · ILCD 변환</button><button class="tab">Flow 매칭 · 복사</button><button class="tab">설치형 실행</button></div>
     </div>
   </div>
 </section>
